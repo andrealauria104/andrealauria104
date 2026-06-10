@@ -21,7 +21,7 @@ I'm a computational biologist with a background in physics of complex systems, w
 
 ## Links
 
-- Personal site: https://yourusername.github.io
-- ORCID: add link
-- Google Scholar: add link
+- Personal site: https://andrealauria104.github.io
+- ORCID: https://orcid.org/0000-0003-4753-861X
+- Google Scholar: https://g.co/kgs/VFP7VFK
 
