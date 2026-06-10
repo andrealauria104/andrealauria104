@@ -14,11 +14,6 @@ I'm a computational biologist with a background in physics of complex systems, w
 - Representation learning
 - Probabilistic modeling
 
-## Selected projects
-
-- **Project name** — short one-line description.
-- **Another project** — short one-line description.
-
 ## Links
 
 - Personal site: https://andrealauria104.github.io
