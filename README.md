@@ -1,6 +1,6 @@
 # Hi, I'm Andrea
 
-I'm a computational biologist with a background in physics of complex systems, working at the intersection of regulatory genomics, epigenomics, bioinformatics, data science, and deep learning.
+I'm a computational biologist and researcher with a background in physics of complex systems, working at the intersection of regulatory genomics, epigenomics, bioinformatics, data science, and deep learning.
 
 ## Background and interests
 
